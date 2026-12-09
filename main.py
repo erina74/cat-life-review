@@ -16,11 +16,13 @@ It writes the review to /output/entry.txt.
 import os
 
 # The review, in the cat's own voice: career, hours, money and
-# relationships, all judged by feline priorities. The turn lands at the
-# end, where the sentence chooses to stop.
+# relationships, all judged by feline priorities. Framed as the cat's
+# annual performance review of its human; the turn lands at the end,
+# where the sentence chooses to stop.
 REVIEW = (
-    "You traded sunlight, sleep and my lap for a job, a mortgage and a "
-    "woman who sneezes at me. Two stars. The tuna was magnificent."
+    "Annual review: you traded sunlight, sleep and my lap for a job, a "
+    "mortgage and a woman who sneezes at me. Two stars. The tuna was "
+    "magnificent."
 )
 
 OUTPUT_PATH = "/output/entry.txt"

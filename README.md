@@ -19,7 +19,7 @@ characters, plain UTF-8 text).
 
 ## The line
 
-> You traded sunlight, sleep and my lap for a job, a mortgage and a woman who sneezes at me. Two stars. The tuna was magnificent.
+> Annual review: you traded sunlight, sleep and my lap for a job, a mortgage and a woman who sneezes at me. Two stars. The tuna was magnificent.
 
 ---
 
