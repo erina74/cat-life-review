@@ -35,6 +35,8 @@ def main() -> None:
         raise ValueError(
             f"review must be 1-{MAX_CHARS} characters, got {len(text)}"
         )
+    if "\n" in text or "\r" in text:
+        raise ValueError("review must be a single line")
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as f:
         f.write(text)
